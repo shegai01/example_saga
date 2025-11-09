@@ -1,0 +1,12 @@
+syntax = "proto";
+go_package=""
+message Order {
+    int64 UserID = 1;
+    int64 Timestamp = 2;
+    repeated Product Product = 3;
+}
+message Product{
+    int64 SKU = 1;
+    double Price = 2;
+    int64 Cnt = 3; 
+}
